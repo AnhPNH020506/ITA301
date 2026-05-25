@@ -1,1 +1,1 @@
-# ITA301
+Dự án Drone Rescue System được phát triển trong khuôn khổ môn ITA301, nhằm ứng dụng công nghệ drone kết hợp trí tuệ nhân tạo (AI) để hỗ trợ công tác tìm kiếm và cứu hộ người mất tích trong các khu vực khó tiếp cận như rừng, núi, hoặc vùng thiên tai.
